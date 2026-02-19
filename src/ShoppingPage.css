@@ -1,0 +1,103 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(33, 33, 34, 0.958);
+    border-radius: 10px;
+
+}
+
+.MainCards{
+    padding: 10px;
+    flex-wrap: wrap;
+    display: flex;
+    max-width: 600px;
+    justify-content: space-between;
+    
+
+}
+
+.cards{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+    margin: 10px;
+    background-color: rgb(255, 208, 127);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.Main-Container{
+    display: flex;
+    gap: 230px;
+}
+
+.Cart-Container{
+    margin-top: 130px;
+}
+
+.Cart-Item-Row{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    background-color: rgb(41, 41, 41);
+    /* padding: 0px 5px 0px 5px; */
+    border-bottom: 2px solid white;
+    padding-top: 5px;
+    
+}
+
+.Image-Box img{
+    width: 80px;
+    height: 80px;
+}
+
+.Cart-Info-Box{
+    display: flex;
+    gap: 20px;
+    
+}
+
+.Cart-Item-Name{
+    width: 200px;
+}
+.Cart-Item-Price{
+    width: 100px;
+}
+
+
+.Cart-Info-Box button{
+    padding: 4px;
+    /* max-width: 100px; */
+    background-color: rgb(235, 157, 21);
+    color: white;
+    font-weight: 600;
+    font-size: 10px;
+    border-radius: 4px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.Cart-Info-Box button:active{
+    transform: scale(0.89);
+}
+
+.cards button{
+    color: white;
+    background-color:rgb(9, 9, 9);
+    padding: 5px;
+    border-radius: 4px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    font-family:cursive;
+}
+
+.cards button:active{
+    transform: scale(0.89);
+}
